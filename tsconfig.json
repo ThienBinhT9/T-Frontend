@@ -19,7 +19,13 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./src/*"],
+      "@auth/*": ["./src/modules/auth/*"],
+      "@feed/*": ["./src/modules/feed/*"],
+      "@insights/*": ["./src/modules/insights/*"],
+      "@profile/*": ["./src/modules/profile/*"],
+      "@settings/*": ["./src/modules/settings/*"],
+      "@marketplace/*": ["./src/modules/marketplace/*"]
     }
   },
   "include": [

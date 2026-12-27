@@ -1,0 +1,52 @@
+export const PROFILE_LIMITS = {
+  MAX_USERNAME_LENGTH: 30,
+  MAX_FULLNAME_LENGTH: 50,
+} as const;
+
+export const RESERVED_USERNAMES = new Set([
+  // Auth routes
+  "login",
+  "register",
+  "logout",
+  "forgot-password",
+  "reset-password",
+  "verify",
+  // App routes
+  "home",
+  "search",
+  "messenger",
+  "activity",
+  "settings",
+  "saved",
+  "insights",
+  "explore",
+  "notifications",
+  // Legal / static
+  "terms",
+  "privacy",
+  "cookies",
+  "about",
+  "help",
+  "contact",
+  // API & hệ thống
+  "api",
+  "admin",
+  "superadmin",
+  "root",
+  "support",
+  "official",
+  "staff",
+  "moderator",
+  "mod",
+  "null",
+  "undefined",
+  "anonymous",
+  "guest",
+  "user",
+  "users",
+  "account",
+  "accounts",
+  "profile",
+  "me",
+  "feed",
+]);

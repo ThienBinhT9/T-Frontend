@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@import "../styles/primitives.css";
+@import "../styles/semantic.css";
+@import "../styles/typography.css";
+
+@theme inline {
+  /* --- Shadcn UI Standard Tokens --- */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius: var(--radius);
+
+  /* --- Trendify Semantic Aliases --- */
+  --color-surface-canvas: var(--surface-canvas);
+  --color-surface-card: var(--surface-card);
+  --color-surface-subtle: var(--surface-subtle);
+
+  --color-brand: var(--brand-default);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-active: var(--brand-active);
+  --color-brand-on: var(--brand-on);
+  --color-brand-pastel: var(--brand-pastel);
+  --color-brand-pastel-foreground: var(--brand-pastel-foreground);
+
+  --color-border-default: var(--border-default);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-brand: var(--border-brand);
+
+  --color-ring-brand: var(--ring-brand);
+  --color-ring-offset: var(--ring-offset);
+
+  /* Status Colors */
+  --color-status-success: var(--status-success);
+  --color-status-success-bg: var(--status-success-bg);
+  --color-status-danger: var(--status-danger);
+  --color-status-danger-bg: var(--status-danger-bg);
+  --color-status-warning: var(--status-warning);
+  --color-status-warning-bg: var(--status-warning-bg);
+  --color-status-info: var(--status-info);
+  --color-status-info-bg: var(--status-info-bg);
+
+  /* Semantic Font Tokens */
+  --font-sans:
+    var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-heading: var(--font-heading), var(--font-sans), sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Breakpoint */
+  --breakpoint-*: initial;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+
+  /* Semantic Typography Scale Tokens */
+  --text-typo-display: var(--typo-display-size);
+  --text-typo-display--line-height: var(--typo-display-leading);
+  --text-typo-h1: var(--typo-h1-size);
+  --text-typo-h1--line-height: var(--typo-h1-leading);
+  --text-typo-h2: var(--typo-h2-size);
+  --text-typo-h2--line-height: var(--typo-h2-leading);
+  --text-typo-h3: var(--typo-h3-size);
+  --text-typo-h3--line-height: var(--typo-h3-leading);
+  --text-typo-subheading: var(--typo-subheading-size);
+  --text-typo-subheading--line-height: var(--typo-subheading-leading);
+  --text-typo-body-lg: var(--typo-body-lg-size);
+  --text-typo-body-lg--line-height: var(--typo-body-lg-leading);
+  --text-typo-body: var(--typo-body-size);
+  --text-typo-body--line-height: var(--typo-body-leading);
+  --text-typo-subtext: var(--typo-subtext-size);
+  --text-typo-subtext--line-height: var(--typo-subtext-leading);
+  --text-typo-caption: var(--typo-caption-size);
+  --text-typo-caption--line-height: var(--typo-caption-leading);
+  --text-typo-overline: var(--typo-overline-size);
+  --text-typo-overline--line-height: var(--typo-overline-leading);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+/* Motion-safe: Tôn trọng người dùng có cơ chế giảm chuyển động */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

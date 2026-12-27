@@ -1,0 +1,47 @@
+/**
+ * PRIMITIVE TOKENS (Tier 1) - Trendify Design System
+ * Không gian màu OKLCH (Hue 145 - Nordic Sage & Deep Moss)
+ * Dải trung tính bạc (Silver Neutral)
+ */
+
+:root {
+  /* Dải màu gốc thương hiệu: Nordic Sage (Hue 145) */
+  --primitive-sage-50: oklch(0.975 0.015 145);
+  --primitive-sage-100: oklch(0.945 0.03 145);
+  --primitive-sage-200: oklch(0.91 0.045 145);
+  --primitive-sage-300: oklch(0.84 0.065 145);
+  --primitive-sage-400: oklch(0.75 0.085 145);
+  --primitive-sage-500: oklch(0.65 0.105 145);
+  --primitive-sage-600: oklch(0.54 0.1 145);
+  --primitive-sage-700: oklch(0.42 0.095 145); /* Deep Moss Core (WCAG AAA 6.1:1 trên nút) */
+  --primitive-sage-800: oklch(0.32 0.08 145);
+  --primitive-sage-900: oklch(0.24 0.06 145);
+  --primitive-sage-950: oklch(0.16 0.04 145);
+
+  /* Dải trung tính bạc nhã nhặn (Silver Neutrals) */
+  --primitive-neutral-0: oklch(1 0 0);
+  --primitive-neutral-50: oklch(0.985 0.004 145);
+  --primitive-neutral-100: oklch(0.96 0.006 145);
+  --primitive-neutral-200: oklch(0.92 0.008 145);
+  --primitive-neutral-300: oklch(0.86 0.01 145);
+  --primitive-neutral-400: oklch(0.72 0.012 145);
+  --primitive-neutral-500: oklch(0.56 0.012 145);
+  --primitive-neutral-600: oklch(0.44 0.012 145);
+  --primitive-neutral-700: oklch(0.34 0.012 145);
+  --primitive-neutral-800: oklch(0.26 0.012 145);
+  --primitive-neutral-900: oklch(0.18 0.012 145);
+  --primitive-neutral-950: oklch(0.12 0.012 145);
+
+  /* Semantic Feedback Primitives */
+  --primitive-danger-50: oklch(0.97 0.02 25);
+  --primitive-danger-500: oklch(0.58 0.22 25);
+  --primitive-danger-600: oklch(0.5 0.22 25);
+
+  --primitive-warning-50: oklch(0.97 0.03 85);
+  --primitive-warning-500: oklch(0.72 0.16 85);
+  --primitive-warning-600: oklch(0.62 0.16 85);
+
+  --primitive-info-50: oklch(0.97 0.02 240);
+  --primitive-info-500: oklch(0.6 0.15 240);
+  --primitive-info-600: oklch(0.5 0.15 240);
+}

@@ -1,0 +1,25 @@
+{
+  "appName": "Trendify",
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "back": "Back"
+  },
+  "nav": {
+    "home": "Home",
+    "marketplace": "Marketplace",
+    "messenger": "Messenger",
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "currency": {
+    "format": "{amount} VND"
+  },
+  "toast": {
+    "networkError": "Unable to connect to the server. Please check your network connection.",
+    "timeoutError": "The request timed out. Please try again.",
+    "rateLimitError": "Too many requests. Please try again in a moment.",
+    "defaultError": "Something went wrong. Please try again later."
+  }
+}

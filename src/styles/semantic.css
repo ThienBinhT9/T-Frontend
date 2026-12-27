@@ -1,0 +1,128 @@
+/**
+ * SEMANTIC TOKENS (Tier 2) - Trendify Design System
+ * Tương thích đồng thời hệ biến chuẩn của shadcn/ui và Trendify Design Tokens
+ * Hỗ trợ Light Mode (:root) và Dark Mode (.dark, [data-theme="dark"])
+ */
+
+:root {
+  /* --- Shadcn UI Standard Variables (Light Mode) --- */
+  --background: var(--primitive-neutral-50);
+  --foreground: var(--primitive-neutral-900);
+
+  --card: var(--primitive-neutral-0);
+  --card-foreground: var(--primitive-neutral-900);
+
+  --popover: var(--primitive-neutral-0);
+  --popover-foreground: var(--primitive-neutral-900);
+
+  --primary: var(--primitive-sage-700); /* Deep Moss Core (CTA 6.1:1 AAA) */
+  --primary-foreground: var(--primitive-neutral-0); /* Trắng ngà */
+
+  --secondary: var(--primitive-sage-200); /* Sage Pastel */
+  --secondary-foreground: var(--primitive-sage-900);
+
+  --muted: var(--primitive-neutral-100);
+  --muted-foreground: var(--primitive-neutral-600);
+
+  --accent: var(--primitive-sage-100);
+  --accent-foreground: var(--primitive-sage-900);
+
+  --destructive: var(--primitive-danger-600);
+  --destructive-foreground: var(--primitive-neutral-0);
+
+  --border: var(--primitive-neutral-200);
+  --input: var(--primitive-neutral-200);
+  --ring: var(--primitive-sage-700);
+
+  --radius: 0.75rem;
+
+  /* --- Trendify Semantic Aliases (Light Mode) --- */
+  --surface-canvas: var(--background);
+  --surface-card: var(--card);
+  --surface-subtle: var(--muted);
+
+  --brand-default: var(--primary);
+  --brand-hover: var(--primitive-sage-800);
+  --brand-active: var(--primitive-sage-900);
+  --brand-on: var(--primary-foreground);
+  --brand-pastel: var(--secondary);
+  --brand-pastel-foreground: var(--secondary-foreground);
+
+  --border-default: var(--border);
+  --border-subtle: var(--primitive-neutral-100);
+  --border-brand: var(--primitive-sage-400);
+
+  --ring-brand: var(--ring);
+  --ring-offset: var(--background);
+
+  /* Status Colors */
+  --status-success: var(--primitive-sage-700);
+  --status-success-bg: var(--primitive-sage-100);
+  --status-danger: var(--primitive-danger-600);
+  --status-danger-bg: var(--primitive-danger-50);
+  --status-warning: var(--primitive-warning-600);
+  --status-warning-bg: var(--primitive-warning-50);
+  --status-info: var(--primitive-info-600);
+  --status-info-bg: var(--primitive-info-50);
+}
+
+.dark,
+[data-theme="dark"] {
+  /* --- Shadcn UI Standard Variables (Dark Mode) --- */
+  --background: var(--primitive-neutral-900); /* Than chì sâu */
+  --foreground: var(--primitive-neutral-100); /* Chữ sáng nhã nhặn */
+
+  --card: var(--primitive-neutral-800); /* Thẻ nổi khối nhẹ */
+  --card-foreground: var(--primitive-neutral-100);
+
+  --popover: var(--primitive-neutral-800);
+  --popover-foreground: var(--primitive-neutral-100);
+
+  --primary: var(--primitive-sage-500); /* Tăng Luminance để rực rỡ trên nền tối */
+  --primary-foreground: var(--primitive-neutral-950);
+
+  --secondary: oklch(0.28 0.04 145); /* Dark Sage Pastel */
+  --secondary-foreground: var(--primitive-sage-200);
+
+  --muted: var(--primitive-neutral-800);
+  --muted-foreground: var(--primitive-neutral-400);
+
+  --accent: oklch(0.28 0.04 145);
+  --accent-foreground: var(--primitive-sage-200);
+
+  --destructive: var(--primitive-danger-500);
+  --destructive-foreground: var(--primitive-neutral-0);
+
+  --border: var(--primitive-neutral-700);
+  --input: var(--primitive-neutral-700);
+  --ring: var(--primitive-sage-400);
+
+  /* --- Trendify Semantic Aliases (Dark Mode) --- */
+  --surface-canvas: var(--background);
+  --surface-card: var(--card);
+  --surface-subtle: var(--muted);
+
+  --brand-default: var(--primary);
+  --brand-hover: var(--primitive-sage-400);
+  --brand-active: var(--primitive-sage-300);
+  --brand-on: var(--primary-foreground);
+  --brand-pastel: var(--secondary);
+  --brand-pastel-foreground: var(--secondary-foreground);
+
+  --border-default: var(--border);
+  --border-subtle: var(--primitive-neutral-800);
+  --border-brand: var(--primitive-sage-600);
+
+  --ring-brand: var(--ring);
+  --ring-offset: var(--background);
+
+  /* Status Colors (Dark) */
+  --status-success: var(--primitive-sage-300);
+  --status-success-bg: oklch(0.26 0.05 145);
+  --status-danger: oklch(0.72 0.18 25);
+  --status-danger-bg: oklch(0.24 0.08 25);
+  --status-warning: oklch(0.8 0.14 85);
+  --status-warning-bg: oklch(0.25 0.06 85);
+  --status-info: oklch(0.75 0.12 240);
+  --status-info-bg: oklch(0.24 0.06 240);
+}

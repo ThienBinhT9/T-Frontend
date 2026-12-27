@@ -1,0 +1,5 @@
+export const PAGINATION_LIMITS = {
+  PAGINATION_LIMIT: 20,
+  PAGINATION_MAX: 100,
+  PAGINATION_MIN: 1,
+} as const;

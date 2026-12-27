@@ -1,0 +1,25 @@
+{
+  "appName": "Trendify",
+  "actions": {
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "submit": "Gửi đi",
+    "back": "Quay lại"
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "marketplace": "Chợ trực tuyến",
+    "messenger": "Tin nhắn",
+    "profile": "Trang cá nhân",
+    "settings": "Cài đặt"
+  },
+  "currency": {
+    "format": "{amount} ₫"
+  },
+  "toast": {
+    "networkError": "Không thể kết nối máy chủ. Vui lòng kiểm tra lại đường truyền mạng.",
+    "timeoutError": "Yêu cầu phản hồi quá thời gian chờ. Vui lòng thử lại.",
+    "rateLimitError": "Bạn thao tác quá nhanh. Vui lòng thử lại sau ít phút.",
+    "defaultError": "Đã có lỗi xảy ra. Vui lòng thử lại sau."
+  }
+}

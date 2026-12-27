@@ -1,0 +1,12 @@
+{
+  "validation": {
+    "invalidEmail": "Please enter a valid email address.",
+    "passwordMin": "Password must be at least {min} characters.",
+    "usernameMin": "Username must be at least {min} characters.",
+    "usernameMax": "Username must not exceed {max} characters.",
+    "usernameFormat": "Username may only contain lowercase letters, numbers, dots (.), and underscores (_).",
+    "usernameReserved": "This username is unavailable.",
+    "fullNameRequired": "Full name is required.",
+    "fullNameMax": "Full name must not exceed {max} characters."
+  }
+}

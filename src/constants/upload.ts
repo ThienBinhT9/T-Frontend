@@ -1,0 +1,5 @@
+export const UPLOAD_LIMITS = {
+  MAX_IMAGE_SIZE_MB: 10,
+  MAX_VIDEO_SIZE_MB: 100,
+  MAX_DOCUMENT_SIZE_MB: 50,
+} as const;

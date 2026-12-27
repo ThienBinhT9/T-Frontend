@@ -1,0 +1,12 @@
+{
+  "validation": {
+    "invalidEmail": "Email không đúng định dạng.",
+    "passwordMin": "Mật khẩu phải có ít nhất {min} ký tự.",
+    "usernameMin": "Tên người dùng phải có ít nhất {min} ký tự.",
+    "usernameMax": "Tên người dùng không được vượt quá {max} ký tự.",
+    "usernameFormat": "Tên người dùng chỉ được chứa chữ thường, số, dấu chấm (.) và gạch dưới (_).",
+    "usernameReserved": "Tên người dùng này không khả dụng.",
+    "fullNameRequired": "Vui lòng nhập họ và tên.",
+    "fullNameMax": "Họ và tên không được vượt quá {max} ký tự."
+  }
+}
